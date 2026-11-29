@@ -52,3 +52,172 @@ body {
   background: var(--placeholder);
   flex-shrink: 0;
 }
+
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding-top: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.post-actions__spacer {
+  flex: 1;
+}
+
+.action-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.action-button:hover {
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.action-button:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 2px;
+}
+
+.action-button--on {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.comment-list {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  color: #fff;
+}
+
+.comment {
+  display: flex;
+  gap: 0.6rem;
+  padding: 0.5rem 0;
+}
+
+.comment p {
+  margin: 0;
+}
+
+.comment-list__empty {
+  color: #fff;
+  margin: 0.75rem 0 0;
+}
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #96b5a8;
+  padding: 0.75rem 1rem 0;
+}
+
+.header__bar {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.icon-button {
+  flex-shrink: 0;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid #333;
+  background: #d6d6d6;
+  color: #111;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.icon-button--round {
+  border-radius: 50%;
+}
+
+.icon-button--square {
+  border-radius: 4px;
+}
+
+.search-bar {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0 1rem;
+  height: 2.75rem;
+  background: #d6d6d6;
+  border-radius: 999px;
+}
+
+.search-bar input {
+  flex: 1;
+  min-width: 0;
+  border: 0;
+  background: transparent;
+  font: inherit;
+  font-weight: 600;
+  outline: none;
+}
+
+.feed-tabs {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 40rem;
+  margin: 0.25rem auto 0;
+}
+
+.feed-tabs__tab {
+  padding: 0.5rem 0.75rem;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  background: transparent;
+  color: #111;
+  font: inherit;
+  cursor: pointer;
+}
+
+.feed-tabs__tab--active {
+  font-weight: 700;
+  border-bottom-color: #111;
+}
+
+.menu-panel {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 0.5rem 1rem;
+  background: #fff;
+}
+
+.menu-panel ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.menu-panel button {
+  width: 100%;
+  padding: 0.75rem 0;
+  border: 0;
+  background: transparent;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+
+.feed__empty {
+  text-align: center;
+  color: #fff;
+  padding: 2rem 1rem;
+}
