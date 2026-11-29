@@ -3,24 +3,29 @@ import ShareButton from "./ShareButton";
 
 function PostActions({
   vote,
-  score,
+  likeCount,
+  dislikeCount, 
   onVote,
   commentCount,
   onToggleComments,
   saved,
   onToggleSaved,
 }) {
+
+  console.log({ likeCount, dislikeCount });
+  
   return (
     <div className="post-actions">
       <ActionButton
         icon="👍"
-        label={score}
+        label={likeCount}
         pressed={vote === "up"}
         onClick={() => onVote("up")}
         ariaLabel="Like"
       />
       <ActionButton
         icon="👎"
+        label={dislikeCount}
         pressed={vote === "down"}
         onClick={() => onVote("down")}
         ariaLabel="Dislike"
@@ -45,3 +50,4 @@ function PostActions({
 }
 
 export default PostActions;   
+

@@ -12,21 +12,27 @@ function PostCard({ post }) {
     setVote(vote === type ? null : type);
   }
 
-  const voteChange = vote === "up" ? 1 : vote === "down" ? -1 : 0;
+  const likeCount = post.likes + (vote === "up" ? 1 : 0);
+  const dislikeCount = post.dislikes + (vote === "down" ? 1 : 0);  
 
   return (
-    <article className="post-card">
+    <article
+  className={`post-card${post.type === "status" ? " post-card--status" : ""}`}
+    >
       <header className="post-card__header">
         <Avatar />
         <span className="post-card__author">{post.author}</span>
       </header>
       <p className="post-card__text">{post.text}</p>
-      <div className="post-card__image" role="img" aria-label="Post image" />
+     {post.type !== "status" && (
+  <div className="post-card__image" role="img" aria-label="Post image" />
+     )}
       <PostActions
         vote={vote}
-        score={post.score + voteChange}
+        likeCount={likeCount}
+        dislikeCount={dislikeCount}
         onVote={handleVote}
-        commentCount={post.comments?.length ?? 0}
+        commentCount={post.comments?.length || 0}
         onToggleComments={() => setShowComments(!showComments)}
         saved={saved}
         onToggleSaved={() => setSaved(!saved)}
