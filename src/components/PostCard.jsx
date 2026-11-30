@@ -21,7 +21,7 @@ function PostCard({ post }) {
   className={`post-card${post.type === "status" ? " post-card--status" : ""}`}
     >
       <header className="post-card__header">
-        <Avatar />
+        <Avatar src={post.avatar} name={post.author} />
         <span className="post-card__author">{post.author}</span>
       </header>
       <p className="post-card__text">{post.text}</p>

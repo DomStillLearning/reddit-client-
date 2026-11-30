@@ -265,3 +265,13 @@ body {
   line-height: 1.4;
 }
 
+img.avatar {
+  object-fit: cover;
+}
+
+.post-card__header .avatar {
+  width: 44px;
+  height: 44px;
+  border: 1px solid var(--surface);
+  box-shadow: 0 0 0 2px var(--accent);
+}

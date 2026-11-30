@@ -9,7 +9,7 @@ function CommentList({ comments }) {
     <ul className="comment-list">
       {comments.map((comment) => (
         <li key={comment.id} className="comment">
-          <Avatar size={28} />
+          <Avatar size={28} src={comment.avatar} name={comment.author} />
           <div>
             <strong>{comment.author}</strong>
             <p>{comment.text}</p>

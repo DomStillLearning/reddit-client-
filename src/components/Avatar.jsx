@@ -1,9 +1,16 @@
-function Avatar({ size = 36 }) {
+function Avatar({ size = 36, src, name = "" }) {
+  const style = { width: size, height: size };
+
+  if (!src) {
+    return <div className="avatar" style={style} aria-hidden="true" />;
+  }
+
   return (
-    <div
+    <img
       className="avatar"
-      style={{ width: size, height: size }}
-      aria-hidden="true"
+      style={style}
+      src={src}
+      alt={name ? `${name}'s profile photo` : ""}
     />
   );
 }
