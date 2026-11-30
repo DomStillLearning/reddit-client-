@@ -1,10 +1,14 @@
 :root {
-  --bg: #368a7c;
-  --ink: #111;
-  --placeholder: #d6d6d6;
-  --line: rgba(255, 255, 255, 0.8);
+  --bg: #cfe3dc;
+  --bg-deep: #a9cbbf;
+  --surface: #f8fbfa;
+  --ink: #16302a;
+  --muted: #4d6b63;
+  --accent: #2a7f6f;
+  --accent-deep: #1f5b50;
+  --line: rgba(22, 48, 42, 0.12);
 }
-
+ 
 * {
   box-sizing: border-box;
 }

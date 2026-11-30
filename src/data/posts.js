@@ -8,7 +8,8 @@ export const posts = [
     id: 1,
     author: "Adrea Enriquez",
     text: "Hello Pisces community, this is my dog Athena 🐕",
-    image: null,
+    image: "/images/athena.jpg",
+    imageAlt: "Athena the dog lying on the couch",
     likes: 10,
     dislikes: 0,
     comments: [

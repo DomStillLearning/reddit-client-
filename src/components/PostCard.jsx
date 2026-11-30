@@ -2,6 +2,7 @@ import { useState } from 'react';
 import Avatar from "./Avatar";
 import PostActions from "./PostActions";
 import CommentList from "./CommentList";
+import PostImage from "./PostImage";
 
 function PostCard({ post }) {
   const [vote, setVote] = useState(null); // "up", "down" or null
@@ -25,8 +26,8 @@ function PostCard({ post }) {
       </header>
       <p className="post-card__text">{post.text}</p>
      {post.type !== "status" && (
-  <div className="post-card__image" role="img" aria-label="Post image" />
-     )}
+  <PostImage src={post.image} alt={post.imageAlt} />
+      )}
       <PostActions
         vote={vote}
         likeCount={likeCount}
