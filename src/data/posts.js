@@ -1,6 +1,6 @@
 
 const MIDLIFE_STATUS =
-  "Turned 26 next year and found myself asking if this is it. Same routine, same commute, and a nagging feeling that I should have done more by now. But I'm learning that a midlife crisis isn't always a collapse. Sometimes it's a nudge to try something new. This year I started learning to code. Anyone else going through the same thing?";
+  "Turning 26 next year and found myself asking if this is it. Same routine, same commute, and a nagging feeling that I should have done more by now. But I'm learning that a midlife crisis isn't always a collapse. Sometimes it's a nudge to try something new. This year I started learning to code. Anyone else going through the same thing?";
 
 
 export const posts = [
@@ -25,7 +25,8 @@ export const posts = [
     author: "Joe Bloggs",
     avatar: "/images/joe_bloggs.jpg",
     text: "Eyes on the sky 👀⭐, ready on the ground 🦶",
-    image: null,
+    image: "/images/fighter_jet.jpg",
+    imageAlt: "Fighter jet flying in the sky",
     likes: 6,
     dislikes: 0,
     comments: [],
@@ -36,18 +37,20 @@ export const posts = [
   author: "Ana Cruz",
   avatar: "/images/ana_cruz.jpg",
   text: "Sunrise walk with the whole pack 🌅",
-  image: null,
+  image: "/images/pack_dogs.jpg",
   likes: 11,
   dislikes: 0,
   feed: "following",
   comments: [
-      {id: 1, author: "Jess Mccoy", avatar: "/images/jess_mccoy.jpg", text: "Omg! As if i missed out 😭"}
+      {id: 1, author: "Matthew Mccoy", avatar: "/images/matthew_mccoy.jpg", text: "Omg! As if i missed out 😭"}
   ],
   },
   {
   id: 4,
   author: "David Seagal",
   avatar: "/images/david_seagal.jpg",
+  image: "/images/corruption.jpg",
+  imageAlt: "Anti-corruption protest",
   text:"Some politicians sees being in a position as an opportunity to get richer.Imagine they spend millions on their campaigns and if you do the math they wouldn't even break, even on what they spent based on their average salaries as a government official. The worst part is they just keep winning since they know how to manipulate their constituents, someone has to step up and make voters education as an elective subject in school.",
   likes: 35,
   dislikes: 2,
@@ -65,8 +68,8 @@ export const posts = [
     likes: 20,
     dislikes: 1,
     comments: [
-        { id: 1, author: "Justin Trooper", text: "I totally understand where you're coming from." },
-        { id: 2, author: "Mark Swift", text: "I'm in the same boat." },
+        { id: 1, author: "Justin Trooper", avatar: "/images/justin_trooper.jpg", text: "I totally understand where you're coming from." },
+        { id: 2, author: "Mark Swift", avatar: "/images/mark_swift.jpg", text: "I'm in the same boat brother." },
     ],
     feed: "following",
     type: "status",
