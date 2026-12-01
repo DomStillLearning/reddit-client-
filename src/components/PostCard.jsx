@@ -3,6 +3,7 @@ import Avatar from "./Avatar";
 import PostActions from "./PostActions";
 import CommentList from "./CommentList";
 import PostImage from "./PostImage";
+import PostVideo from "./PostVideo";
 
 function PostCard({ post }) {
   const [vote, setVote] = useState(null); // "up", "down" or null
@@ -25,8 +26,12 @@ function PostCard({ post }) {
         <span className="post-card__author">{post.author}</span>
       </header>
       <p className="post-card__text">{post.text}</p>
-     {post.type !== "status" && (
-  <PostImage src={post.image} alt={post.imageAlt} />
+      {post.type !== "status" && (
+        post.video ? (
+          <PostVideo src={post.video} label={post.videoLabel} />
+        ) : (
+          <PostImage src={post.image} alt={post.imageAlt} />
+        )
       )}
       <PostActions
         vote={vote}

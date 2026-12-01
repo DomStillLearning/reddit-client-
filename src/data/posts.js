@@ -73,7 +73,28 @@ export const posts = [
     ],
     feed: "following",
     type: "status",
-  }
+  },
+  {
+  id: 6,
+  author: "Clarence Nemenio",
+  avatar: "/images/clarence_avatar.jpg",
+  text: "Cleaning up my front lawn for the weekend.",
+  video: "/images/videos/clarence_nemenio.mp4",
+  videoLabel: "Short video by Clarence Nemenio",
+  likes: 119,
+  dislikes: 2,
+  feed: "community",
+  comments: [
+       { id: 1, author: "Mark Johnson", avatar: "/images/mark_johnson.jpg", text: "Looks great!" },
+       { id: 2, author: "Tiny Tune", avatar: "/images/tiny_tune.jpg", text: "I love how you keep your lawn so clean!" }, ]
+  },
 
-];
+]
+
+
+
+
+
+
+
 

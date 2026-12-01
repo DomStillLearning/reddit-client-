@@ -275,3 +275,14 @@ img.avatar {
   border: 1px solid var(--surface);
   box-shadow: 0 0 0 2px var(--accent);
 }
+
+.post-card__video {
+  display: block;
+  width: 100%;
+  max-height: 70vh;
+  border-radius: 10px;
+  background: #000;
+}
+
+
+
